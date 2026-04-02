@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <math.h>
+
+void main() {
+    float numero1, numero2, r;
+printf("X: ");
+scanf("%f", &numero1);
+printf("Y: ");
+scanf("%f", &numero2);
+ r = pow(numero1,numero2);
+printf("resultado = %.2f", r);
+}
+    

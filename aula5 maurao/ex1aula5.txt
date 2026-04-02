@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+void main() {
+    float C, i, t, m;
+    
+    
+    printf("Capital: ");
+    scanf("%f", &C);
+    
+    printf("Juros (%): ");
+    scanf("%f", &i);
+    
+    printf("Tempo: ");
+    scanf("%f", &t);
+    
+     m = C * (1 + i * t);
+     
+    printf("Montante: %f", m);
+}
